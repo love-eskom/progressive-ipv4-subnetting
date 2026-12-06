@@ -1,0 +1,10 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Scratch / temporary working files
+scratch/
+*.tmp
+*.bak
